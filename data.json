@@ -1,8 +1,8 @@
 {
   "title": "Daily X digest for @CraftDeskApp · 2026-11-26",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "timezone": "America/New_York",
-  "updated": "2026-11-30T06:45:00-05:00",
+  "updated": "2026-12-01T06:30:00-05:00",
   "brand_title": "CraftDesk X Virality Score",
   "brand_handle": "@CraftDeskApp",
   "operator": {
@@ -28,148 +28,25 @@
     "no_hits_reasons": true,
     "marker_class": "xvs-dash-2026"
   },
-  "window": "Fri Nov 27 6 AM ET to Mon Nov 30 6:20 AM ET (holiday weekend, original posts only)",
+  "window": "Original posts (no replies or reposts) from Nov 29 ~6:15 AM to Dec 1 ~6:15 AM ET (48h)",
   "min_views": 5000,
   "star_views": 10000,
   "hits": [
     {
-      "name": "Shopify",
-      "handle": "@Shopify",
-      "views": 7500163,
-      "url": "https://x.com/Shopify/status/2126306870067376638",
-      "created_at": "2026-11-27T13:27:17.000Z",
-      "hook": "It’s Black Friday. Let’s get into it.",
-      "text": "It’s Black Friday. Let’s get into it.\n\nBroadcasting live from Sphere: real-time data, trending products, and infra metrics. https://t.co/fjdUUYhL9n",
-      "highlight": true,
-      "quote_post": false
-    },
-    {
-      "name": "Shopify",
-      "handle": "@Shopify",
-      "views": 5127996,
-      "url": "https://x.com/Shopify/status/2126343791418241470",
-      "created_at": "2026-11-27T15:54:00.000Z",
-      "hook": "Those are real orders lighting up Vegas",
-      "text": "Those are real orders lighting up Vegas\n\n@harleyf and @benjaminsehl break down Black Friday shopping as it happens https://t.co/iSzyhjcfnt",
-      "highlight": true,
-      "quote_post": false
-    },
-    {
-      "name": "Shopify",
-      "handle": "@Shopify",
-      "views": 2581003,
-      "url": "https://x.com/Shopify/status/2126429556504760740",
-      "created_at": "2026-11-27T21:34:48.000Z",
-      "hook": "A tour of the BFCM globe with @pushmatrix",
-      "text": "A tour of the BFCM globe with @pushmatrix https://t.co/ZoEU0EcaOa",
-      "highlight": true,
-      "quote_post": false
-    },
-    {
       "name": "Codie Sanchez",
       "handle": "@Codie_Sanchez",
-      "views": 400498,
-      "url": "https://x.com/Codie_Sanchez/status/2126802044325339415",
-      "created_at": "2026-11-28T22:14:56.000Z",
-      "hook": "Nobody likes to believe this but there is a high correlation between your success and:",
-      "text": "Nobody likes to believe this but there is a high correlation between your success and:\n\n- speed of ordering\n- speed of walking \n- speed of everything you do",
-      "highlight": true,
-      "quote_post": false,
-      "draft_en": "Weekend market or con this weekend? Show me your table setup.",
-      "video_tip": "Ask for photos; no video needed."
-    },
-    {
-      "name": "Codie Sanchez",
-      "handle": "@Codie_Sanchez",
-      "views": 255503,
+      "views": 291568,
       "url": "https://x.com/Codie_Sanchez/status/2127048501536186750",
       "created_at": "2026-11-29T14:34:16.000Z",
       "hook": "Your entire life will change when you realize the richest people live “boring” lives day to day. They get up early. Follow the same routine ",
-      "text": "Your entire life will change when you realize the richest people live “boring” lives day to day. They get up early. Follow the same routine every day. Spend most nights at home. Barely drink. No matter how exciting chaos looks from the outside, routine and monotony is how you get",
-      "highlight": true,
-      "quote_post": false
-    },
-    {
-      "name": "Codie Sanchez",
-      "handle": "@Codie_Sanchez",
-      "views": 67203,
-      "url": "https://x.com/Codie_Sanchez/status/2126323762916159590",
-      "created_at": "2026-11-27T14:34:24.000Z",
-      "hook": "I regret to inform you that you don’t need to be a genius to make money. Pick one thing, spend 10,000 hours getting good at it, figure out h",
-      "text": "I regret to inform you that you don’t need to be a genius to make money. Pick one thing, spend 10,000 hours getting good at it, figure out how to get paid for it, and keep doing it long after than anybody else. The ROI for taking action has never been higher. Get out of your own way and start.",
-      "highlight": true,
-      "quote_post": false
-    },
-    {
-      "name": "Codie Sanchez",
-      "handle": "@Codie_Sanchez",
-      "views": 39010,
-      "url": "https://x.com/Codie_Sanchez/status/2126723572374593930",
-      "created_at": "2026-11-28T17:03:06.000Z",
-      "hook": "One of the most underrated use cases for Grok Bot right now is getting lower quotes from our suppliers.",
-      "text": "One of the most underrated use cases for Grok Bot right now is getting lower quotes from our suppliers.\n\nYou build 3 bots:\n\n- One gets quotes from every distributor near you\n- One compares price, freight, and order minimums\n- Another takes the best offer back to the others and",
-      "highlight": true,
-      "quote_post": false
-    },
-    {
-      "name": "Shopify",
-      "handle": "@Shopify",
-      "views": 36223,
-      "url": "https://x.com/Shopify/status/2126375215961686213",
-      "created_at": "2026-11-27T17:58:52.000Z",
-      "hook": "Shopify Live Globe 2026",
-      "text": "Shopify Live Globe 2026 https://t.co/9WNDxmusww",
-      "highlight": true,
-      "quote_post": false
-    },
-    {
-      "name": "Codie Sanchez",
-      "handle": "@Codie_Sanchez",
-      "views": 34017,
-      "url": "https://x.com/Codie_Sanchez/status/2126412785340776486",
-      "created_at": "2026-11-27T20:28:09.000Z",
-      "hook": "You underestimate the power of small things in your life to make you happy.",
-      "text": "You underestimate the power of small things in your life to make you happy.\n\nGrowing up, I lived one house down from my grandparents. Not a single childhood memory doesn't have them in it. We didn't have money. My mom's a special education teacher, dad had a small business, https://t.co/LBk9Ag9Up6",
-      "highlight": true,
-      "quote_post": false
-    },
-    {
-      "name": "Codie Sanchez",
-      "handle": "@Codie_Sanchez",
-      "views": 32167,
-      "url": "https://x.com/Codie_Sanchez/status/2126361238456221806",
-      "created_at": "2026-11-27T17:03:19.000Z",
-      "hook": "Getting rich, oversimplified:",
-      "text": "Getting rich, oversimplified:\n\nSell stuff to millionaires until you become one. https://t.co/jTrzPHoher",
-      "highlight": true,
-      "quote_post": false
-    },
-    {
-      "name": "Codie Sanchez",
-      "handle": "@Codie_Sanchez",
-      "views": 27072,
-      "url": "https://x.com/Codie_Sanchez/status/2127137582366507025",
-      "created_at": "2026-11-29T20:28:14.000Z",
-      "hook": "Unpopular take: do more business with family you love.",
-      "text": "Unpopular take: do more business with family you love. \n\nMy dad works for me. My brother worked for me, now works with my dad. My mom has worked for me. My husband and I run our business together. \n\nDoes it mean having incredibly hard moments and setting expectations? Yes. https://t.co/Z4FnjLClgj",
-      "highlight": true,
-      "quote_post": false
-    },
-    {
-      "name": "Codie Sanchez",
-      "handle": "@Codie_Sanchez",
-      "views": 26377,
-      "url": "https://x.com/Codie_Sanchez/status/2126686130166739222",
-      "created_at": "2026-11-28T14:34:20.000Z",
-      "hook": "People love gambling but so rarely bet on themselves.",
-      "text": "People love gambling but so rarely bet on themselves. \n\nWhen I sent the first Contrarian Thinking newsletter from my kitchen table in February 2020, we had 102 people signed up. This week we’re about to cross 1 million subscribers (we’re at 958,871 as of posting this). Even on my https://t.co/S4bzlsgIjl",
+      "text": "Your entire life will change when you realize the richest people live “boring” lives day to day. They get up early. Follow the same routine every day. Spend most nights at home. Barely drink. No matter how exciting chaos looks from the outside, routine and monotony is how you get rich. Drama is a poor person’s daily life.",
       "highlight": true,
       "quote_post": false
     },
     {
       "name": "Tony Dinh",
       "handle": "@tdinh_me",
-      "views": 26088,
+      "views": 126055,
       "url": "https://x.com/tdinh_me/status/2127220489773015462",
       "created_at": "2026-11-30T01:57:41.000Z",
       "hook": "I met this guy who vibecoded his own personal \"Everything App\", basically how I imagine apps will be like in the future.",
@@ -180,7 +57,40 @@
     {
       "name": "Codie Sanchez",
       "handle": "@Codie_Sanchez",
-      "views": 25643,
+      "views": 53883,
+      "url": "https://x.com/Codie_Sanchez/status/2127410878655909903",
+      "created_at": "2026-11-30T14:34:13.000Z",
+      "hook": "You only get hate from two types of people:",
+      "text": "You only get hate from two types of people:\n\n1. Those who have done less than you\n2. Those who are scared you’re going to do more than them",
+      "highlight": true,
+      "quote_post": false
+    },
+    {
+      "name": "Codie Sanchez",
+      "handle": "@Codie_Sanchez",
+      "views": 33356,
+      "url": "https://x.com/Codie_Sanchez/status/2127137582366507025",
+      "created_at": "2026-11-29T20:28:14.000Z",
+      "hook": "Unpopular take: do more business with family you love. ",
+      "text": "Unpopular take: do more business with family you love. \n\nMy dad works for me. My brother worked for me, now works with my dad. My mom has worked for me. My husband and I run our business together. \n\nDoes it mean having incredibly hard moments and setting expectations? Yes. Difficult conversations... Yes.\n\nWhether you consider your family blood or friends, there's nothing better than growing something with people who you love.",
+      "highlight": true,
+      "quote_post": false
+    },
+    {
+      "name": "Codie Sanchez",
+      "handle": "@Codie_Sanchez",
+      "views": 30596,
+      "url": "https://x.com/Codie_Sanchez/status/2127448337800445982",
+      "created_at": "2026-11-30T17:03:04.000Z",
+      "hook": "We’re hiring 3 six-figure+ killers at Contrarian Thinking HQ.",
+      "text": "We’re hiring 3 six-figure+ killers at Contrarian Thinking HQ.\n\n1. AI-forward marketer: run growth for our 15M+ follower media brand w/ a team of ppl + agents you lead. Work closely with our content, creative & finance teams to turn attention into profit. Must have shipped your own AI workflows (Claude Code/Cursor/n8n) and be able to show them. \n\n2. Head of Partnerships & Sponsorships: build out our sponsorship team on top of our podcast, YouTube, newsletter & live events. \n\n3. Head of Strategy & Growth: grow our biz scaling advisory serving business owners. Must have scaled a business or big b",
+      "highlight": true,
+      "quote_post": false
+    },
+    {
+      "name": "Codie Sanchez",
+      "handle": "@Codie_Sanchez",
+      "views": 28654,
       "url": "https://x.com/Codie_Sanchez/status/2127070182031917202",
       "created_at": "2026-11-29T16:00:25.000Z",
       "hook": "No your parents didn’t give you everything, and they weren’t perfect but they likely gave you everything they were capable of...",
@@ -189,215 +99,252 @@
       "quote_post": false
     },
     {
+      "name": "Codie Sanchez",
+      "handle": "@Codie_Sanchez",
+      "views": 15514,
+      "url": "https://x.com/Codie_Sanchez/status/2127500015639650341",
+      "created_at": "2026-11-30T20:28:25.000Z",
+      "hook": "Do you manage your life or create it? ",
+      "text": "Do you manage your life or create it? \n\nHere’s the difference from Tony Robbins: https://t.co/oD5PZDzvRF",
+      "highlight": true,
+      "quote_post": false
+    },
+    {
+      "name": "Shopify",
+      "handle": "@Shopify",
+      "views": 11571,
+      "url": "https://x.com/Shopify/status/2127411724030484664",
+      "created_at": "2026-11-30T14:37:35.000Z",
+      "hook": "Shopify Live Globe 2026 https://t.co/tJQtjvMwMj",
+      "text": "Shopify Live Globe 2026 https://t.co/tJQtjvMwMj",
+      "highlight": true,
+      "quote_post": false
+    },
+    {
       "name": "Tony Dinh",
       "handle": "@tdinh_me",
-      "views": 21525,
-      "url": "https://x.com/tdinh_me/status/2126569731830550755",
-      "created_at": "2026-11-28T06:51:48.000Z",
-      "hook": "That's actually smart 😂",
-      "text": "That's actually smart 😂 https://t.co/el1Hoeg3Kg",
-      "highlight": true,
-      "quote_post": true
-    },
-    {
-      "name": "Shopify",
-      "handle": "@Shopify",
-      "views": 16369,
-      "url": "https://x.com/Shopify/status/2126679595151986961",
-      "created_at": "2026-11-28T14:08:21.000Z",
-      "hook": "It’s a good day to be an entrepreneur",
-      "text": "It’s a good day to be an entrepreneur https://t.co/mdNMpvkdIB",
-      "highlight": true,
-      "quote_post": true
-    },
-    {
-      "name": "Tony Dinh",
-      "handle": "@tdinh_me",
-      "views": 15141,
-      "url": "https://x.com/tdinh_me/status/2126914269321322772",
-      "created_at": "2026-11-29T05:40:52.000Z",
-      "hook": "Looks like we need a new GitHub that's designed for agents. They keep suspending my agents' GitHub account 🫪",
-      "text": "Looks like we need a new GitHub that's designed for agents. They keep suspending my agents' GitHub account 🫪",
-      "highlight": true,
-      "quote_post": false
-    },
-    {
-      "name": "Shopify",
-      "handle": "@Shopify",
-      "views": 8479,
-      "url": "https://x.com/Shopify/status/2126395121616986456",
-      "created_at": "2026-11-27T19:17:58.000Z",
-      "hook": "How we pulled off our Black Friday live show from @SphereVegas",
-      "text": "How we pulled off our Black Friday live show from @SphereVegas https://t.co/JtAHsA3W3I https://t.co/tqcBLo0y5X",
-      "highlight": false,
-      "quote_post": true
-    },
-    {
-      "name": "Arvid Kahl",
-      "handle": "@arvidkahl",
-      "views": 7199,
-      "url": "https://x.com/arvidkahl/status/2126328882890686963",
-      "created_at": "2026-11-27T14:54:45.000Z",
-      "hook": "I’m not doing Black Friday deals this year.",
-      "text": "I’m not doing Black Friday deals this year. \n\nFeel free to buy my published works at full price 🥰 at https://t.co/hf7VuQKCCI, https://t.co/28qr7ymSdm, and https://t.co/T49N7exmjV.",
-      "highlight": false,
-      "quote_post": false,
-      "draft_en": "After Black Friday weekend, which one sounds more like you? A) I ran a discount and it moved stock. B) I kept full prices and people still bought. C) I discounted and wish I hadn't.",
-      "video_tip": "No video; text-only which-version question."
-    },
-    {
-      "name": "Arvid Kahl",
-      "handle": "@arvidkahl",
-      "views": 7106,
-      "url": "https://x.com/arvidkahl/status/2126470200174186885",
-      "created_at": "2026-11-28T00:16:18.000Z",
-      "hook": "AI isn’t necessarily a leap in intelligence levels, but a reversal of intelligence scarcity.",
-      "text": "AI isn’t necessarily a leap in intelligence levels, but a reversal of intelligence scarcity.\n\nIt doesn’t take a genius to do listen to a podcast episode and note down the most interesting topics. But to do it for more than 3 hours a day just drains a human.\n\nGPUs? Not so much.",
+      "views": 8885,
+      "url": "https://x.com/tdinh_me/status/2127220590562222361",
+      "created_at": "2026-11-30T01:58:05.000Z",
+      "hook": "The guy is @ayysoni",
+      "text": "The guy is @ayysoni",
       "highlight": false,
       "quote_post": false
     },
     {
       "name": "Arvid Kahl",
       "handle": "@arvidkahl",
-      "views": 6934,
-      "url": "https://x.com/arvidkahl/status/2126480594980786320",
-      "created_at": "2026-11-28T00:57:36.000Z",
-      "hook": "A year ago, I would have chuckled and wholeheartedly agreed.",
-      "text": "A year ago, I would have chuckled and wholeheartedly agreed. \n\nToday, my first thought is: “A single comment would have caused an agent  to retain the code.” Or a properly written ticket. Or engram/Entire context note.\n\nOur tools are only as good as our maintenance of them. https://t.co/wl2fLoC1XM",
-      "highlight": false,
-      "quote_post": true
-    },
-    {
-      "name": "Arvid Kahl",
-      "handle": "@arvidkahl",
-      "views": 6892,
-      "url": "https://x.com/arvidkahl/status/2126680911056183335",
-      "created_at": "2026-11-28T14:13:35.000Z",
-      "hook": "🤣",
-      "text": "🤣 https://t.co/UTEIBIx2dw",
-      "highlight": false,
-      "quote_post": true
-    },
-    {
-      "name": "Shopify",
-      "handle": "@Shopify",
-      "views": 6545,
-      "url": "https://x.com/Shopify/status/2126402222489485446",
-      "created_at": "2026-11-27T19:46:11.000Z",
-      "hook": "The green jackets are a nice touch",
-      "text": "The green jackets are a nice touch https://t.co/gAPR3hl3oY",
+      "views": 6827,
+      "url": "https://x.com/arvidkahl/status/2127414418048770151",
+      "created_at": "2026-11-30T14:48:17.000Z",
+      "hook": "Give your agents access to error tracking, telemetry, and REAL performance data, ideally from an APM.",
+      "text": "Give your agents access to error tracking, telemetry, and REAL performance data, ideally from an APM.\n\nAnd it will find those weird 30ms race conditions you could never figure out before :) https://t.co/VQVaxObNJG",
       "highlight": false,
       "quote_post": false
     },
     {
       "name": "Arvid Kahl",
       "handle": "@arvidkahl",
-      "views": 5933,
+      "views": 6756,
       "url": "https://x.com/arvidkahl/status/2127123629766807766",
       "created_at": "2026-11-29T19:32:48.000Z",
       "hook": "Hey grandpa, how did it feel to be in the middle of the singularity event?",
       "text": "Hey grandpa, how did it feel to be in the middle of the singularity event?\n\nMe: https://t.co/ttfOrr186p",
       "highlight": false,
-      "quote_post": true
+      "quote_post": false
+    },
+    {
+      "name": "Shopify",
+      "handle": "@Shopify",
+      "views": 6696,
+      "url": "https://x.com/Shopify/status/2127478317771117002",
+      "created_at": "2026-11-30T19:02:12.000Z",
+      "hook": "How many times have I looked at this today? https://t.co/ftDEQTdamG",
+      "text": "How many times have I looked at this today? https://t.co/ftDEQTdamG",
+      "highlight": false,
+      "quote_post": false
     },
     {
       "name": "Arvid Kahl",
       "handle": "@arvidkahl",
-      "views": 5364,
+      "views": 6148,
+      "url": "https://x.com/arvidkahl/status/2127405510387531934",
+      "created_at": "2026-11-30T14:12:53.000Z",
+      "hook": "Good morning, fellow meat proxies. I hope you have a wonderful week approving your agents' PRs (without much review) and running all the com",
+      "text": "Good morning, fellow meat proxies. I hope you have a wonderful week approving your agents' PRs (without much review) and running all the commands they suggest for production.\n\nEnjoy!",
+      "highlight": false,
+      "quote_post": false
+    },
+    {
+      "name": "Tony Dinh",
+      "handle": "@tdinh_me",
+      "views": 5715,
+      "url": "https://x.com/tdinh_me/status/2127348790315339942",
+      "created_at": "2026-11-30T10:27:30.000Z",
+      "hook": "TypingMind now fully support right-to-left languages and UI. 🙃 https://t.co/grobUhaLoJ",
+      "text": "TypingMind now fully support right-to-left languages and UI. 🙃 https://t.co/grobUhaLoJ",
+      "highlight": false,
+      "quote_post": false
+    },
+    {
+      "name": "Arvid Kahl",
+      "handle": "@arvidkahl",
+      "views": 5662,
       "url": "https://x.com/arvidkahl/status/2127009698239205436",
       "created_at": "2026-11-29T12:00:04.000Z",
-      "hook": "Wherever it was previously hard to reliably apply sustained intelligence to a problem, we’ll be seeing this graph.",
+      "hook": "Wherever it was previously hard to reliably apply sustained intelligence to a problem, we’ll be seeing this graph. ",
       "text": "Wherever it was previously hard to reliably apply sustained intelligence to a problem, we’ll be seeing this graph. \n\nNot because there is higher intelligence, but because it’s much more sustained. https://t.co/gG5R6wOZRX",
       "highlight": false,
-      "quote_post": true
+      "quote_post": false
+    },
+    {
+      "name": "Arvid Kahl",
+      "handle": "@arvidkahl",
+      "views": 5594,
+      "url": "https://x.com/arvidkahl/status/2127452540694389010",
+      "created_at": "2026-11-30T17:19:46.000Z",
+      "hook": "A joyous Cyber Monday to all who celebrate.",
+      "text": "A joyous Cyber Monday to all who celebrate.",
+      "highlight": false,
+      "quote_post": false
+    },
+    {
+      "name": "Arvid Kahl",
+      "handle": "@arvidkahl",
+      "views": 5266,
+      "url": "https://x.com/arvidkahl/status/2127184281072218478",
+      "created_at": "2026-11-29T23:33:48.000Z",
+      "hook": "https://t.co/ihazDCMv3a https://t.co/AE3l5IFBJO",
+      "text": "https://t.co/ihazDCMv3a https://t.co/AE3l5IFBJO",
+      "highlight": false,
+      "quote_post": false
+    },
+    {
+      "name": "Arvid Kahl",
+      "handle": "@arvidkahl",
+      "views": 5187,
+      "url": "https://x.com/arvidkahl/status/2127524212751618560",
+      "created_at": "2026-11-30T22:04:34.000Z",
+      "hook": "There really is no reason not to run a full agentic security sweep across your codebase at least once a week.",
+      "text": "There really is no reason not to run a full agentic security sweep across your codebase at least once a week.",
+      "highlight": false,
+      "quote_post": false
     }
   ],
-  "hits_count": 25,
+  "hits_count": 18,
   "patterns": [
-    "Black Friday live / BFCM data",
-    "\"Nobody likes to believe this\" correlation list",
-    "\"Unpopular take\"",
-    "boring routines = success",
-    "opting out of Black Friday deals",
-    "agents and vibecoded apps",
-    "one-line jokes with a screenshot"
+    "contrarian one-liner (\"Unpopular take\")",
+    "numbered list of two types",
+    "\"boring\" wealth framing",
+    "hiring post with a number",
+    "Cyber Monday one-liner",
+    "vibecoded personal app story",
+    "\"Would you stop at my table?\" photo question"
   ],
   "virals": [
     {
-      "name": "PROMlNENCES",
-      "handle": "@PROMlNENCES",
-      "views": 55820,
-      "url": "https://x.com/PROMlNENCES/status/2127097537618215230",
-      "hook": "walking through artist alley, booth owner who doesn't know hololive sees my ita bag"
+      "name": "NightShade_TCG",
+      "handle": "@NightShade_TCG",
+      "views": 24646,
+      "url": "https://x.com/NightShade_TCG/status/2127540501075087582",
+      "hook": "Would you stop at my table?"
+    },
+    {
+      "name": "clausstudios",
+      "handle": "@clausstudios",
+      "views": 9851,
+      "url": "https://x.com/clausstudios/status/2127605583339827332",
+      "hook": "New originals on my table all day at TCC Artist Alley"
+    },
+    {
+      "name": "ahhgela",
+      "handle": "@ahhgela",
+      "views": 9093,
+      "url": "https://x.com/ahhgela/status/2127612082032173435",
+      "hook": "Convergence Fest artist alley: 173-champion gacha sticker pack"
     }
   ],
   "outsiders": [
     {
-      "name": "PROMlNENCES",
-      "handle": "@PROMlNENCES",
-      "views": 55820,
-      "url": "https://x.com/PROMlNENCES/status/2127097537618215230",
-      "hook": "walking through artist alley, booth owner who doesn't know hololive sees my ita bag"
+      "name": "NightShade_TCG",
+      "handle": "@NightShade_TCG",
+      "views": 24646,
+      "url": "https://x.com/NightShade_TCG/status/2127540501075087582",
+      "hook": "Would you stop at my table?"
+    },
+    {
+      "name": "clausstudios",
+      "handle": "@clausstudios",
+      "views": 9851,
+      "url": "https://x.com/clausstudios/status/2127605583339827332",
+      "hook": "New originals on my table all day at TCC Artist Alley"
+    },
+    {
+      "name": "ahhgela",
+      "handle": "@ahhgela",
+      "views": 9093,
+      "url": "https://x.com/ahhgela/status/2127612082032173435",
+      "hook": "Convergence Fest artist alley: 173-champion gacha sticker pack"
     }
   ],
-  "outsiders_count": 1,
-  "virals_narrative": "Holiday weekend: Shopify's Black Friday live show from the Sphere dominated (7.5M views), and Codie Sanchez's list and 'unpopular take' posts carried the weekend. arvidkahl's 'not doing Black Friday deals' got 7.2K. In the niche, a joke about walking through artist alley hit 55.8K. No new posts from HipopMarkets, BoothKeeper or BuildersBenchRe.",
+  "outsiders_count": 3,
+  "virals_narrative": "Codie_Sanchez dominated the watchlist again with contrarian life/business one-liners (291K on 'the richest people live boring lives'). Shopify's Cyber Monday posts and tdinh_me's vibecoded Everything App story also cleared. In the niche, artist alley table posts led: a simple 'Would you stop at my table?' photo hit 24.6K. No new posts from HipopMarkets, BoothKeeper or BuildersBenchRe.",
   "virals_target": 5,
   "virals_window": "last ~24h",
   "no_hits": [
     {
       "handle": "@Square",
-      "reason": "no original posts in window",
+      "reason": "no original posts in the window",
       "max_views": null
     },
     {
       "handle": "@thepatwalls",
-      "reason": "no original posts in window",
+      "reason": "no original posts in the window",
       "max_views": null
     },
     {
       "handle": "@HipopMarkets",
-      "reason": "competitor: no posts in window",
+      "reason": "no original posts in the window",
       "max_views": null
     },
     {
       "handle": "@BoothKeeper",
-      "reason": "competitor: no posts in window",
+      "reason": "no original posts in the window",
       "max_views": null
     },
     {
       "handle": "@BuildersBenchRe",
-      "reason": "competitor: no posts in window",
+      "reason": "no original posts in the window",
       "max_views": null
     }
   ],
   "day_roster": [
     {
-      "handle": "@Shopify",
-      "name": "Shopify",
-      "views": 7500163,
-      "total_views": 15276778,
-      "hit": true
-    },
-    {
       "handle": "@Codie_Sanchez",
       "name": "Codie Sanchez",
-      "views": 400498,
-      "total_views": 907490,
+      "views": 291568,
+      "total_views": 457394,
       "hit": true
     },
     {
       "handle": "@tdinh_me",
       "name": "Tony Dinh",
-      "views": 26088,
-      "total_views": 64285,
+      "views": 126055,
+      "total_views": 144908,
+      "hit": true
+    },
+    {
+      "handle": "@Shopify",
+      "name": "Shopify",
+      "views": 11571,
+      "total_views": 18267,
       "hit": true
     },
     {
       "handle": "@arvidkahl",
       "name": "Arvid Kahl",
-      "views": 7199,
-      "total_views": 52009,
+      "views": 6827,
+      "total_views": 47018,
       "hit": true
     },
     {
@@ -409,7 +356,28 @@
     },
     {
       "handle": "@thepatwalls",
-      "name": "thepatwalls",
+      "name": "Pat Walls",
+      "views": 0,
+      "total_views": 0,
+      "hit": false
+    },
+    {
+      "handle": "@HipopMarkets",
+      "name": "Hipop Markets",
+      "views": 0,
+      "total_views": 0,
+      "hit": false
+    },
+    {
+      "handle": "@BoothKeeper",
+      "name": "BoothKeeper",
+      "views": 0,
+      "total_views": 0,
+      "hit": false
+    },
+    {
+      "handle": "@BuildersBenchRe",
+      "name": "The Builders Bench",
       "views": 0,
       "total_views": 0,
       "hit": false
@@ -426,16 +394,16 @@
   "you_rank": {
     "best_views": 0,
     "total_views": 0,
-    "best_url": "https://x.com/CraftDeskApp",
-    "rank_among_watchlist": 7,
-    "total_accounts": 7,
+    "best_url": null,
+    "rank_among_watchlist": 10,
+    "total_accounts": 10,
     "vs_5k": "pending",
     "vs_10k": "pending"
   },
   "previous_day": {
-    "date": "2026-11-27",
-    "hits_count": 5,
-    "total_views": 1538820
+    "date": "2026-11-30",
+    "hits_count": 25,
+    "total_views": 16286450
   },
   "follower_goal": {
     "handle": "@CraftDeskApp",
@@ -447,70 +415,41 @@
     "target_date": "2026-11-30"
   },
   "leaderboards": {
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-01",
     "tracking_start": "2026-10-25",
     "days_included": [
-      "2026-11-24",
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "month_days_included": [
-      "2026-11-02",
-      "2026-11-03",
-      "2026-11-04",
-      "2026-11-05",
-      "2026-11-06",
-      "2026-11-09",
-      "2026-11-10",
-      "2026-11-11",
-      "2026-11-12",
-      "2026-11-13",
-      "2026-11-16",
-      "2026-11-17",
-      "2026-11-18",
-      "2026-11-19",
-      "2026-11-20",
-      "2026-11-23",
-      "2026-11-24",
-      "2026-11-25",
-      "2026-11-26",
-      "2026-11-27",
-      "2026-11-30"
+      "2026-12-01"
     ],
     "week": {
-      "label": "Rolling week · Nov 24–Nov 30",
+      "label": "Rolling week · Nov 25–Dec 1",
       "range": [
-        "2026-11-24",
-        "2026-11-30"
+        "2026-11-25",
+        "2026-12-01"
       ],
       "entries": [
         {
           "handle": "@Shopify",
           "name": "Shopify",
-          "hits": 11,
-          "days": 4,
+          "hits": 13,
+          "days": 5,
           "best": 7500163,
-          "views": 16704553,
+          "views": 16722820,
           "is_you": false
         },
         {
           "handle": "@Codie_Sanchez",
           "name": "Codie Sanchez",
-          "hits": 29,
+          "hits": 30,
           "days": 5,
           "best": 400498,
-          "views": 2017867,
-          "is_you": false
-        },
-        {
-          "handle": "@arvidkahl",
-          "name": "Arvid Kahl",
-          "hits": 20,
-          "days": 4,
-          "best": 54614,
-          "views": 219606,
+          "views": 2125165,
           "is_you": false
         },
         {
@@ -518,8 +457,17 @@
           "name": "Tony Dinh",
           "hits": 9,
           "days": 3,
-          "best": 26088,
-          "views": 119618,
+          "best": 126055,
+          "views": 242342,
+          "is_you": false
+        },
+        {
+          "handle": "@arvidkahl",
+          "name": "Arvid Kahl",
+          "hits": 22,
+          "days": 4,
+          "best": 54614,
+          "views": 223144,
           "is_you": false
         },
         {
@@ -534,64 +482,46 @@
       ]
     },
     "month": {
-      "label": "November 2026 · from Nov 1",
+      "label": "December 2026 · from Dec 1",
       "range": [
-        "2026-11-01",
-        "2026-11-30"
+        "2026-12-01",
+        "2026-12-01"
       ],
       "entries": [
         {
-          "handle": "@Shopify",
-          "name": "Shopify",
-          "hits": 22,
-          "days": 12,
-          "best": 7500163,
-          "views": 20925990,
-          "is_you": false
-        },
-        {
           "handle": "@Codie_Sanchez",
           "name": "Codie Sanchez",
-          "hits": 142,
-          "days": 21,
-          "best": 400498,
-          "views": 7653850,
+          "hits": 6,
+          "days": 1,
+          "best": 291568,
+          "views": 453571,
           "is_you": false
         },
         {
           "handle": "@tdinh_me",
           "name": "Tony Dinh",
-          "hits": 47,
-          "days": 16,
-          "best": 59937,
-          "views": 652399,
+          "hits": 3,
+          "days": 1,
+          "best": 126055,
+          "views": 140655,
+          "is_you": false
+        },
+        {
+          "handle": "@Shopify",
+          "name": "Shopify",
+          "hits": 2,
+          "days": 1,
+          "best": 11571,
+          "views": 18267,
           "is_you": false
         },
         {
           "handle": "@arvidkahl",
           "name": "Arvid Kahl",
-          "hits": 63,
-          "days": 19,
-          "best": 54614,
-          "views": 645373,
-          "is_you": false
-        },
-        {
-          "handle": "@Square",
-          "name": "Square",
-          "hits": 4,
-          "days": 4,
-          "best": 29074,
-          "views": 87615,
-          "is_you": false
-        },
-        {
-          "handle": "@thepatwalls",
-          "name": "Pat Walls",
-          "hits": 2,
-          "days": 2,
-          "best": 5705,
-          "views": 10868,
+          "hits": 7,
+          "days": 1,
+          "best": 6827,
+          "views": 41440,
           "is_you": false
         }
       ]
