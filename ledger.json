@@ -626,6 +626,32 @@
         "best": 6827,
         "views": 41440
       }
+    },
+    "2026-12-02": {
+      "@Codie_Sanchez": {
+        "name": "Codie Sanchez",
+        "hits": 6,
+        "best": 115294,
+        "views": 373583
+      },
+      "@Shopify": {
+        "name": "Shopify",
+        "hits": 3,
+        "best": 13221,
+        "views": 32649
+      },
+      "@tdinh_me": {
+        "name": "Tony Dinh",
+        "hits": 4,
+        "best": 8589,
+        "views": 29100
+      },
+      "@arvidkahl": {
+        "name": "Arvid Kahl",
+        "hits": 4,
+        "best": 8471,
+        "views": 28757
+      }
     }
   }
 }
