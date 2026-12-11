@@ -766,6 +766,44 @@
         "best": 9366,
         "views": 15656
       }
+    },
+    "2026-12-11": {
+      "@Codie_Sanchez": {
+        "name": "Codie Sanchez",
+        "hits": 5,
+        "best": 92906,
+        "views": 220044
+      },
+      "@Square": {
+        "name": "Square",
+        "hits": 1,
+        "best": 65117,
+        "views": 65117
+      },
+      "@tdinh_me": {
+        "name": "Tony Dinh",
+        "hits": 1,
+        "best": 29982,
+        "views": 29982
+      },
+      "@arvidkahl": {
+        "name": "Arvid Kahl",
+        "hits": 5,
+        "best": 10481,
+        "views": 35294
+      },
+      "@thepatwalls": {
+        "name": "Pat Walls",
+        "hits": 1,
+        "best": 7597,
+        "views": 7597
+      },
+      "@Shopify": {
+        "name": "Shopify",
+        "hits": 1,
+        "best": 7375,
+        "views": 7375
+      }
     }
   }
 }
