@@ -804,6 +804,32 @@
         "best": 7375,
         "views": 7375
       }
+    },
+    "2026-12-14": {
+      "@Codie_Sanchez": {
+        "name": "Codie Sanchez",
+        "hits": 7,
+        "best": 263558,
+        "views": 537789
+      },
+      "@arvidkahl": {
+        "name": "Arvid Kahl",
+        "hits": 5,
+        "best": 16797,
+        "views": 42149
+      },
+      "@tdinh_me": {
+        "name": "Tony Dinh",
+        "hits": 2,
+        "best": 15987,
+        "views": 22923
+      },
+      "@thepatwalls": {
+        "name": "Pat Walls",
+        "hits": 2,
+        "best": 9606,
+        "views": 17376
+      }
     }
   }
 }
